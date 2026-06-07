@@ -1,0 +1,7 @@
+{
+  "name": "KrushiSetu: Farmer's Digital Hub",
+  "description": "A digital platform for farmers to ask questions, buy/sell equipment, check daily market prices, and get expert farming tips, fostering a supportive agricultural community.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
